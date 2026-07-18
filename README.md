@@ -8,10 +8,8 @@ Welcome to my learning repository.
   - Frontend
   - Backend
   
-- Programming Languages
+- Programming Language
   - C++
-  - Java
-  - Python
   
 - Data Structures & Algorithms
 
