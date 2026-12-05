@@ -1,0 +1,23 @@
+#### Variables :-
+There are 3 ways to create a variable in JS i.e. let,var & const
+```JS
+let age = 19;
+age = 21;                    
+console.log(age);               // No error
+
+let age = 19;
+let age = 21;
+console.log(age);               // Error
+
+var age = 19;
+var age = 21;                   // No error
+
+const age = 19;
+age = 21;                       // Error
+```
+
+**Note :-** Use let if value has to change otherwise use const always
+
+###### Rules :-
+- Starts with letters (A-Z or a-z) , underscore( _ ) or dollar($)
+- Contains letters , digits , underscore and dollar
