@@ -1,0 +1,58 @@
+#### Data Types :-
+There are two types of data types i.e. Primitive & Non-primitive
+
+
+```JS
+1)Primitive :-
+string , number , boolean , undefined , null , BigInt , Symbol
+Ex :-
+let a;
+console.log(a);             // Undefined
+
+let b = null;
+console.log(b);            // Null
+
+
+
+2)Non-Primitive :-
+Object , Array
+Ex :-
+let person = {name : "Rajesh" , age : 21};           // Object
+console.log(person.name);                    // Rajesh
+
+let a = ["Rajesh" , 21];                             // Array
+console.log(a[0]);                 // Rajesh
+```
+
+###### IMP :-
+- typeof is used to check the datatype of the variable
+
+```js
+let name = "Rajesh";
+console.log(typeof(name));                      // String
+```
+<br>
+<br>
+
+#### Type Conversion :-
+It converts the value from one datatype to another data type
+
+**1)Implicit (Type Coercion):-** JS automatically converts 
+Ex :-
+```js
+"5" + 3  -->  53
+"5" - 3  --> 2
+"5" * 2  --> 10
+```
+
+**2)Explicit :-** User has to convert manually
+Number() , String() , Boolean() , parseInt() , parseFloat()
+
+String to integer is parseInt() and String to float is parseFloat()
+Ex :-
+```js
+let a = "100";
+let b = Number(a);
+console.log(b);             // 100
+console.log(typeof(b));      // number
+```
