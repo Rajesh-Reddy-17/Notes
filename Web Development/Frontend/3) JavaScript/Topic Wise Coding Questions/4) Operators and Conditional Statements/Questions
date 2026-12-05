@@ -1,0 +1,59 @@
+# Questions
+
+1.  Given let a = 15, b = 4; print the sum, difference, product, quotient and remainder.
+2.  Check whether a number is even: print true or false using %.
+3.  Given let num = 4729; print its last digit.
+4.  A person can vote if age is 18 or more AND they are a citizen. Write it with && and print the result.
+5.  Electricity bill: first 100 units cost ₹5 each, units above 100 cost ₹8 each. Print the bill for units = 150.
+
+
+
+
+# Answers 
+
+// Q1
+let a = 15;
+let b = 4;
+console.log("Sum is : ",a+b);
+console.log("Difference is : ",a-b);
+console.log("Product is : ",a*b);
+console.log("Quotient is : ",a/b);
+console.log("Remainder is : ",a%b);
+
+
+
+// Q2
+let num = 100;
+if(num%2==0) {
+    console.log("Even number");
+}
+else{
+    console.log("Odd number");
+}
+
+
+
+// Q3
+let number = 4729;
+let lastDigit = number%10;
+console.log(lastDigit);
+
+
+
+// Q4
+let age = 20;
+if(age>=18) {
+    console.log("You can vote");
+}
+else{
+    console.log("You cannot vote");
+}
+
+
+
+// Q5
+let units = 150;
+let first100Units = 100*5;
+let after100Units = 50*8;
+let totalUnits = first100Units + after100Units;
+console.log(totalUnits);
