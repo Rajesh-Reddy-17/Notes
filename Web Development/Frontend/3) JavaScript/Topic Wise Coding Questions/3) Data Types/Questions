@@ -1,0 +1,45 @@
+# Questions
+1.  Create one variable of each type: string, number, boolean, undefined, null. Print the typeof of each.
+2.  You have let a = "50"; let b = "30";. Print their real sum (80, not "5030").
+3.  Create an object book with title, author and price. Print only the title.
+4.  Create an array of 4 fruits. Print the first and the last fruit.
+
+
+
+
+# Answers
+
+// Q1
+let name = "Rajesh";
+let age = 21;
+let isStudent = true;
+let a;
+let b = null;
+
+console.log(typeof(name));
+console.log(typeof(age));
+console.log(typeof(isStudent));
+console.log(typeof(a));
+console.log(typeof(b));
+
+
+
+// Q2
+let var1 = "50";
+var1 = Number(var1)
+let var2 = "30";
+var2 = Number(var2)
+let sum = Number(var1+var2);
+console.log(sum);
+
+
+
+// Q3
+let book = {title:"Ramayanam" , author:"Valmiki" , price:1000}
+console.log(book.title);
+
+
+
+//Q4
+let fruits = ["Apple" , "Banana" , "Grapes" , "Dragon fruit"];
+console.log(fruits[0] , fruits[3]);
