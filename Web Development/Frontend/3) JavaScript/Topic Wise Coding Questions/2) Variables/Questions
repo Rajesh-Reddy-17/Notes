@@ -8,6 +8,7 @@
 
 
 
+
 # Answers
 
 // Q1
@@ -17,14 +18,19 @@ const college = "\tLTSU";
 console.log(name,age,college)
 
 
+
 //Q2
 let marks = 70;
 marks = 85;
 console.log(marks);
 
+
+
 //Q3
 const PI = 3.14;
 console.log(PI);
+
+
 
 //Q4
 let x = "apple";
